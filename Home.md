@@ -1,5 +1,7 @@
 Welcome to the GurukulaProjectForServiceNow wiki!
 
+This Wiki tells How to Test Gurukula application with Selenium Automated Framework Tests. 
+
 **Test cases covered with Automation:**
 1) Verify Login with Invalid Credentials
 2) Verify Login with Valid Credentials
